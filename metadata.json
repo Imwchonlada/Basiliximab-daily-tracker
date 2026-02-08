@@ -1,0 +1,5 @@
+{
+  "name": "Basiliximab Daily Tracker",
+  "description": "A secure hospital pharmacy web app for tracking the daily use and billing of Basiliximab. It features a dashboard with analytics, a detailed records view with search and filtering, and data entry forms, all designed for pharmacists.",
+  "requestFramePermissions": []
+}
